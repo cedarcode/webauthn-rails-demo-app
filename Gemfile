@@ -5,11 +5,11 @@ source 'https://rubygems.org'
 gem 'rails', "~> 8.1.4"
 gem "webauthn", "~> 3.5"
 
-gem 'bootsnap', '~> 1.26', require: false
+gem 'bootsnap', '~> 1.27', require: false
 gem 'importmap-rails', '~> 2.2'
 gem 'json', '< 3' # https://github.com/rails/rails/issues/58685
 gem 'propshaft', '~> 1.3'
-gem 'puma', '~> 8.1'
+gem 'puma', '~> 8.2'
 gem "rollbar", "~> 3.8"
 gem 'sqlite3', '>= 1.4'
 gem 'stimulus-rails', '~> 1.3'
@@ -34,5 +34,5 @@ end
 group :test do
   gem 'capybara', '~> 3.26'
   gem 'minitest-stub_any_instance', '~> 1.0'
-  gem 'selenium-webdriver', '~> 4.54'
+  gem 'selenium-webdriver', '~> 4.55'
 end
