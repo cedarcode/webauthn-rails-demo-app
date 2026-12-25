@@ -15,7 +15,7 @@ gem 'sqlite3', '>= 1.4'
 gem 'stimulus-rails', '~> 1.3'
 
 group :development, :deploy do
-  gem "kamal", '~> 2.12'
+  gem "kamal", '~> 2.13'
 end
 
 group :development, :test do
