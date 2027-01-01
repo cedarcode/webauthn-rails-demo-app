@@ -15,7 +15,7 @@ gem 'sqlite3', '>= 1.4'
 gem 'stimulus-rails', '~> 1.3'
 
 group :development, :deploy do
-  gem "kamal", '~> 2.12'
+  gem "kamal", '~> 2.13'
 end
 
 group :development, :test do
@@ -27,7 +27,7 @@ end
 group :development do
   gem "brakeman", '~> 8.1'
   gem "bundler-audit", '~> 0.9.3'
-  gem "rack-mini-profiler", "~> 5.0"
+  gem "rack-mini-profiler", "~> 6.0"
   gem 'web-console', '~> 4.3'
 end
 
